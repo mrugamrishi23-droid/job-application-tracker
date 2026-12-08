@@ -1,0 +1,9 @@
+{
+  "name": "ApplyFlow Job Tracker",
+  "short_name": "ApplyFlow",
+  "start_url": "/dashboard",
+  "display": "standalone",
+  "background_color": "#f5f7fb",
+  "theme_color": "#4f46e5",
+  "icons": []
+}
